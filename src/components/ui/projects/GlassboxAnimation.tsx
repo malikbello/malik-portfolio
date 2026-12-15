@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 
 // A tiny see-through network: signals travel from the input layer to the
-// output, and one digit lights up, as in the Glassbox Digits app.
+// output, and one digit lights up, as in the Glassbox app.
 const LAYERS = [4, 6, 5, 3];
 const W = 280;
 const H = 96;

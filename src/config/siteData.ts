@@ -272,11 +272,11 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    name: "Glassbox Digits: A See-Through Neural Network",
+    name: "Glassbox: See-Through Neural Networks",
     category: "ML & Data Science",
     year: "2026",
     description:
-      "Draw a digit and watch a 52,650-parameter network think, explain itself and learn, live in the browser. Written from scratch with no ML libraries: NumPy for the recorded training run, plain JavaScript for inference, pixel evidence (gradient \u00d7 input), calibrated confidence with an out-of-distribution check, a replay of every layer from random weights, and live training in a Web Worker. 98.45% on the 10,000 MNIST test digits, re-checked in the browser on load; the JavaScript maths is tested against NumPy to 1e-4.",
+      "Two neural networks written from scratch with no ML libraries (NumPy for training, plain JavaScript in the browser) that you can watch think. A 52,650-parameter digit network reads handwriting at 98.45% on the 10,000 MNIST test digits, with a replay of every layer from random weights and live training in a Web Worker. A 212,082-parameter convolutional network names 50 kinds of Quick, Draw! doodle at 89.0% on 50,000 held-out drawings (95.4% top three), showing every filter map as you draw. Both explain themselves with gradient \u00d7 input evidence and calibrated confidence, and their JavaScript maths is tested against NumPy to 1e-4.",
     stack: ["NumPy", "JavaScript", "Web Workers", "Canvas", "Cloudflare Pages"],
     links: [
       { label: "Live Demo", url: "https://glassbox-digits.pages.dev" },
