@@ -17,11 +17,13 @@ import { ScrapePipelineAnimation } from "@/components/ui/projects/ScrapePipeline
 import { SkylineGrowthAnimation } from "@/components/ui/projects/SkylineGrowthAnimation";
 import { GovernanceAnimation } from "@/components/ui/projects/GovernanceAnimation";
 import { MatchcutAnimation } from "@/components/ui/projects/MatchcutAnimation";
+import { GlassboxAnimation } from "@/components/ui/projects/GlassboxAnimation";
 
 // Each project gets its own small, running visualisation — same idea as the
 // Algorithms section, but illustrating what that specific project does.
 function projectAnimation(name: string) {
   if (name.includes("Matchcut")) return <MatchcutAnimation />;
+  if (name.includes("Glassbox")) return <GlassboxAnimation />;
   if (name.includes("AIDER")) return <AIDERAnimation />;
   if (name.includes("Bedrock RAG")) return <RAGFlowAnimation />;
   if (name.includes("Maya")) return <VoiceWaveAnimation />;

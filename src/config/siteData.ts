@@ -272,6 +272,19 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    name: "Glassbox: See-Through Neural Networks",
+    category: "ML & Data Science",
+    year: "2026",
+    description:
+      "Two neural networks written from scratch with no ML libraries (NumPy for training, plain JavaScript in the browser) that you can watch think. A 52,650-parameter digit network reads handwriting at 98.45% on the 10,000 MNIST test digits, with a replay of every layer from random weights and live training in a Web Worker. A 212,082-parameter convolutional network names 50 kinds of Quick, Draw! doodle at 89.0% on 50,000 held-out drawings (95.4% top three), showing every filter map as you draw. Both explain themselves with gradient \u00d7 input evidence and calibrated confidence, and their JavaScript maths is tested against NumPy to 1e-4.",
+    stack: ["NumPy", "JavaScript", "Web Workers", "Canvas", "Cloudflare Pages"],
+    links: [
+      { label: "Live Demo", url: "https://glassbox-digits.pages.dev" },
+      { label: "GitHub", url: "https://github.com/malikbello/glassbox-digits" },
+    ],
+    featured: true,
+  },
+  {
     name: "AIDER — AI-Driven Emergency Response",
     category: "AI Engineering",
     year: "2025",
