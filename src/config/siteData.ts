@@ -272,6 +272,19 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    name: "Glassbox Digits: A See-Through Neural Network",
+    category: "ML & Data Science",
+    year: "2026",
+    description:
+      "Draw a digit and watch a 52,650-parameter network think, explain itself and learn, live in the browser. Written from scratch with no ML libraries: NumPy for the recorded training run, plain JavaScript for inference, pixel evidence (gradient \u00d7 input), calibrated confidence with an out-of-distribution check, a replay of every layer from random weights, and live training in a Web Worker. 98.45% on the 10,000 MNIST test digits, re-checked in the browser on load; the JavaScript maths is tested against NumPy to 1e-4.",
+    stack: ["NumPy", "JavaScript", "Web Workers", "Canvas", "Cloudflare Pages"],
+    links: [
+      { label: "Live Demo", url: "https://glassbox-digits.pages.dev" },
+      { label: "GitHub", url: "https://github.com/malikbello/glassbox-digits" },
+    ],
+    featured: true,
+  },
+  {
     name: "AIDER — AI-Driven Emergency Response",
     category: "AI Engineering",
     year: "2025",
